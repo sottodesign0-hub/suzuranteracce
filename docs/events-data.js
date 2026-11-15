@@ -41,7 +41,9 @@ const EVENTS = [
     title: "台湾ランタン祭り",
     time: "10:30〜16:00",
     desc: "台湾料理とランタン作りワークショップ。本場の味と手づくりランタンを楽しむ一日。すずらんテラスSOTTOにて開催します。",
-    img: "event/1212taiwan-lantern.png"
+    img: "event/1212taiwan-lantern.png",
+    link: "https://peatix.com/event/5276525",
+    linkLabel: "Peatix で申し込む"
   }
 ];
 
