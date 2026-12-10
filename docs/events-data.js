@@ -44,6 +44,11 @@ const EVENTS = [
     img: "event/1212taiwan-lantern.png",
     link: "https://peatix.com/event/5276525",
     linkLabel: "Peatix で申し込む"
+  },
+  {
+    date: "2027-01-20",
+    cat: "event",
+    title: "THE TERRACE 交流会"
   }
 ];
 
