@@ -49,6 +49,12 @@ const EVENTS = [
     date: "2027-01-20",
     cat: "event",
     title: "THE TERRACE 交流会"
+  },
+  {
+    date: "2027-02-17",
+    cat: "event",
+    title: "腸活喫茶×ヘッドスパ",
+    time: "10:00〜16:00"
   }
 ];
 
