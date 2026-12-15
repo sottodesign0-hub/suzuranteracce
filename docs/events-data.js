@@ -49,6 +49,7 @@ const EVENTS = [
     title: "THE TERRACE 交流会",
     time: "9:30〜12:00",
     desc: "すずらんテラスRoom3で、福森マリコさん（ライフ&ビジネスデザインコーチ／ISD個性心理学 グランドマスター講師）と清水裕子さん（Re.rayzner®認定 意識統合セラピスト）がつくる、大人のための交流会。個性心理学と潜在意識、それぞれの専門を持つお二人と過ごす、ゆったりとした朝のひととき。心がほどける、やさしいご縁を。｜参加費 2,500円（BONPOINT CAFEの選べるランチ代込み・4種からお選びいただけます）｜先着8名さま",
+    img: "event/0120terrace.png",
     link: "https://os7form.com/f/a9d7dd92",
     linkLabel: "お申し込みフォーム"
   },
@@ -56,13 +57,17 @@ const EVENTS = [
     date: "2027-01-24",
     cat: "cafe",
     title: "台湾喫茶",
-    time: "10:30〜16:00"
+    time: "10:30〜16:00",
+    desc: "台湾料理を喫茶で頂く時間。10:30〜16:00／すずらんテラスSOTTO。",
+    img: "event/0124taiwan.png"
   },
   {
     date: "2027-02-17",
     cat: "event",
     title: "腸活喫茶×ヘッドスパ",
-    time: "10:00〜16:00"
+    time: "10:00〜16:00",
+    desc: "腸活ランチと癒しのヘッドスパを楽しむ一日。詳細は coming soon。",
+    img: "event/0217comingsoon.png"
   }
 ];
 
