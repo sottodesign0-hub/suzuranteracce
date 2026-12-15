@@ -21,7 +21,6 @@ const EVENTS = [
     title: "交流喫茶＆Room3お披露目会",
     time: "11:30〜15:30",
     desc: "NATTER COFFEE による交流喫茶と、完成した ROOM3 のお披露目会を開催します。",
-    img: "natter1118.png",
     link: "https://peatix.com/event/5211924",
     linkLabel: "Peatix で申し込む"
   },
@@ -31,7 +30,6 @@ const EVENTS = [
     title: "みんなで弔辞を書こう！〜今までの私を振り返る時間〜",
     time: "10:30〜／参加費 1,000円（ドーナツ＆コーヒー付き）",
     desc: "葬儀司会者による、自分の人生を振り返るワークショップ。“弔辞”を通して今までの私を見つめ直し、これからの私を輝かせる時間です。",
-    img: "event/1118WS.png",
     link: "https://peatix.com/event/5237208",
     linkLabel: "Peatix で申し込む"
   },
@@ -48,7 +46,17 @@ const EVENTS = [
   {
     date: "2027-01-20",
     cat: "event",
-    title: "THE TERRACE 交流会"
+    title: "THE TERRACE 交流会",
+    time: "9:30〜12:00",
+    desc: "すずらんテラスRoom3で、福森マリコさん（ライフ&ビジネスデザインコーチ／ISD個性心理学 グランドマスター講師）と清水裕子さん（Re.rayzner®認定 意識統合セラピスト）がつくる、大人のための交流会。個性心理学と潜在意識、それぞれの専門を持つお二人と過ごす、ゆったりとした朝のひととき。心がほどける、やさしいご縁を。｜参加費 2,500円（BONPOINT CAFEの選べるランチ代込み・4種からお選びいただけます）｜先着8名さま",
+    link: "https://os7form.com/f/a9d7dd92",
+    linkLabel: "お申し込みフォーム"
+  },
+  {
+    date: "2027-01-24",
+    cat: "cafe",
+    title: "台湾喫茶",
+    time: "10:30〜16:00"
   },
   {
     date: "2027-02-17",
