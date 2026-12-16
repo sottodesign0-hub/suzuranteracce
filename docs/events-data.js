@@ -66,7 +66,7 @@ const EVENTS = [
     title: "台湾喫茶",
     time: "11:00〜17:00（16:30 ラストオーダー）",
     desc: "台湾料理を喫茶で頂く時間。11:00〜17:00（16:30 ラストオーダー）／1F喫茶・すずらんテラスSOTTO。",
-    img: "event/0124taiwan.png"
+    img: "event/0124taiwan-v2.png"
   },
   {
     date: "2027-01-27",
