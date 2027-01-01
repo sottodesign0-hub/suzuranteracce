@@ -44,13 +44,6 @@ const EVENTS = [
     linkLabel: "Peatix で申し込む"
   },
   {
-    date: "2027-01-07",
-    cat: "event",
-    title: "ヘッドスパ モニター会",
-    time: "10:30〜16:00（Room2・限定3名）",
-    desc: "ヘッドスパのモニター会を開催します。Room2にて、10:30〜16:00・限定3名さま。"
-  },
-  {
     date: "2027-01-20",
     cat: "event",
     title: "THE TERRACE 交流会",
